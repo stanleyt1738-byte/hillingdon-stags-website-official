@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22T22:55:02.580Z",
+  "lastUpdated": "2026-11-29T21:01:45.856Z",
   "source": "https://www.mitoofootball.com/LeagueTab.cfm?TblName=Matches&DivisionID=4&LeagueCode=MDXS2026",
   "season": "2026/27",
   "division": "Middlesex County Sunday League · Division Three",
@@ -19,6 +19,19 @@
     },
     {
       "pos": 2,
+      "team": "Richmond Saints",
+      "P": 7,
+      "W": 5,
+      "D": 0,
+      "L": 2,
+      "GF": 34,
+      "GA": 15,
+      "GD": 19,
+      "Pts": 15,
+      "us": false
+    },
+    {
+      "pos": 3,
       "team": "Bedfont FC Dons",
       "P": 8,
       "W": 5,
@@ -31,7 +44,7 @@
       "us": false
     },
     {
-      "pos": 3,
+      "pos": 4,
       "team": "Whitton Wanderers Reserves",
       "P": 5,
       "W": 4,
@@ -40,19 +53,6 @@
       "GF": 13,
       "GA": 5,
       "GD": 8,
-      "Pts": 12,
-      "us": false
-    },
-    {
-      "pos": 4,
-      "team": "Richmond Saints",
-      "P": 6,
-      "W": 4,
-      "D": 0,
-      "L": 2,
-      "GF": 20,
-      "GA": 14,
-      "GD": 6,
       "Pts": 12,
       "us": false
     },
@@ -137,13 +137,13 @@
     {
       "pos": 11,
       "team": "London Tigers",
-      "P": 5,
+      "P": 6,
       "W": 0,
       "D": 0,
-      "L": 5,
-      "GF": 1,
-      "GA": 16,
-      "GD": -15,
+      "L": 6,
+      "GF": 2,
+      "GA": 30,
+      "GD": -28,
       "Pts": 0,
       "us": false
     }
