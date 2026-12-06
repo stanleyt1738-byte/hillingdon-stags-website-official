@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:01:45.856Z",
+  "lastUpdated": "2026-12-06T21:01:47.976Z",
   "source": "https://www.mitoofootball.com/LeagueTab.cfm?TblName=Matches&DivisionID=4&LeagueCode=MDXS2026",
   "season": "2026/27",
   "division": "Middlesex County Sunday League · Division Three",
@@ -45,6 +45,19 @@
     },
     {
       "pos": 4,
+      "team": "Hillingdon Stags",
+      "P": 9,
+      "W": 4,
+      "D": 2,
+      "L": 3,
+      "GF": 24,
+      "GA": 23,
+      "GD": 1,
+      "Pts": 14,
+      "us": true
+    },
+    {
+      "pos": 5,
       "team": "Whitton Wanderers Reserves",
       "P": 5,
       "W": 4,
@@ -57,7 +70,7 @@
       "us": false
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "Frost Lions",
       "P": 8,
       "W": 4,
@@ -68,19 +81,6 @@
       "GD": 0,
       "Pts": 12,
       "us": false
-    },
-    {
-      "pos": 6,
-      "team": "Hillingdon Stags",
-      "P": 8,
-      "W": 3,
-      "D": 2,
-      "L": 3,
-      "GF": 16,
-      "GA": 23,
-      "GD": -7,
-      "Pts": 11,
-      "us": true
     },
     {
       "pos": 7,
@@ -137,13 +137,13 @@
     {
       "pos": 11,
       "team": "London Tigers",
-      "P": 6,
+      "P": 7,
       "W": 0,
       "D": 0,
-      "L": 6,
+      "L": 7,
       "GF": 2,
-      "GA": 30,
-      "GD": -28,
+      "GA": 38,
+      "GD": -36,
       "Pts": 0,
       "us": false
     }
