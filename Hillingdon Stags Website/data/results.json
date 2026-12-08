@@ -1,7 +1,73 @@
 {
-  "lastUpdated": "2026-12-08T09:23:45.018Z",
+  "lastUpdated": "2026-12-08T21:01:48.506Z",
   "source": "https://www.mitoofootball.com/FixtResMonth.cfm?TblName=Matches&DivisionID=4&LeagueCode=MDXS2026&MonthNo={8..12,1..5}",
   "results": [
+    {
+      "date": "2026-12-06",
+      "competition": "Division Three",
+      "home": "Hillingdon Stags",
+      "homeGoals": 8,
+      "away": "London Tigers",
+      "awayGoals": 0,
+      "venue": "Coney Green",
+      "scorers": [],
+      "motm": null
+    },
+    {
+      "date": "2026-11-22",
+      "competition": "Division Three",
+      "home": "Jugg Boyz",
+      "homeGoals": 5,
+      "away": "Hillingdon Stags",
+      "awayGoals": 0,
+      "venue": "Cranford Community College",
+      "scorers": [],
+      "motm": null
+    },
+    {
+      "date": "2026-11-15",
+      "competition": "Division Three",
+      "home": "Hillingdon Stags",
+      "homeGoals": 1,
+      "away": "Heathrow Club Reserves",
+      "awayGoals": 0,
+      "venue": "Coney Green",
+      "scorers": [],
+      "motm": null
+    },
+    {
+      "date": "2026-11-08",
+      "competition": "Division Three",
+      "home": "SNM",
+      "homeGoals": 4,
+      "away": "Hillingdon Stags",
+      "awayGoals": 3,
+      "venue": "Cranford Community College",
+      "scorers": [],
+      "motm": null
+    },
+    {
+      "date": "2026-11-01",
+      "competition": "Division Three",
+      "home": "Richmond Saints",
+      "homeGoals": 4,
+      "away": "Hillingdon Stags",
+      "awayGoals": 6,
+      "venue": "Bedfont Football & Social Club",
+      "scorers": [],
+      "motm": null
+    },
+    {
+      "date": "2026-10-11",
+      "competition": "Division Three",
+      "home": "Moor Mead",
+      "homeGoals": 3,
+      "away": "Hillingdon Stags",
+      "awayGoals": 3,
+      "venue": "Marble Hill Park",
+      "scorers": [],
+      "motm": null
+    },
     {
       "date": "2026-09-27",
       "competition": "Division Three",
