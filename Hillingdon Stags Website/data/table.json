@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:01:48.237Z",
+  "lastUpdated": "2026-12-14T21:01:48.760Z",
   "source": "https://www.mitoofootball.com/LeagueTab.cfm?TblName=Matches&DivisionID=4&LeagueCode=MDXS2026",
   "season": "2026/27",
   "division": "Middlesex County Sunday League · Division Three",
@@ -102,9 +102,9 @@
       "W": 4,
       "D": 0,
       "L": 4,
-      "GF": 16,
+      "GF": 17,
       "GA": 17,
-      "GD": -1,
+      "GD": 0,
       "Pts": 12,
       "us": false
     },
@@ -142,8 +142,8 @@
       "D": 0,
       "L": 8,
       "GF": 4,
-      "GA": 42,
-      "GD": -38,
+      "GA": 43,
+      "GD": -39,
       "Pts": 0,
       "us": false
     }
